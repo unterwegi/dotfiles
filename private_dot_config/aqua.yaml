@@ -37,5 +37,5 @@ packages:
   - name: anomalyco/opencode@v1.19.6
   - name: github/copilot-cli@v1.0.129
   - name: typst/typst@v0.15.1
-  - name: josephburnett/jd@v2.5.0
+  - name: josephburnett/jd@v2.5.1
   - name: openai/codex@rust-v0.177.4
