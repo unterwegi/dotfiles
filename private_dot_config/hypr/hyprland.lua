@@ -22,12 +22,11 @@ hl.config({
 
 -- Autostart
 hl.on("hyprland.start", function()
+    hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
     hl.exec_cmd("wayle panel start")
     hl.exec_cmd("hyprlauncher -d")
     hl.exec_cmd("uwsm app -- ~/.local/libexec/polkit-agent")
     hl.exec_cmd("uwsm app -- swaybg -o \\* -i ~/.config/wallpaper.png -m fill")
-    hl.exec_cmd("uwsm app -- ~/.cargo/bin/clipboard-sync")
-    hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
 end)
 
 require("keybindings")
